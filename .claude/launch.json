@@ -1,0 +1,92 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "clearlane-stage",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "5173", "--strictPort"],
+      "port": 5173
+    },
+    {
+      "name": "qa-main",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/Craig Cossairt/Code/clearlane-review2",
+        "run",
+        "preview",
+        "--",
+        "--port",
+        "4180",
+        "--strictPort"
+      ],
+      "port": 4180
+    },
+    {
+      "name": "site-local",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/Craig Cossairt/Code/clearlane-review2",
+        "vite",
+        "preview",
+        "--config",
+        "C:/Users/Craig Cossairt/Code/clearlane-review2/vite.config.ts",
+        "--outDir",
+        "C:/Users/Craig Cossairt/Code/clearlane/tools/out/site/clearlane",
+        "--port",
+        "4181",
+        "--strictPort"
+      ],
+      "port": 4181
+    },
+    {
+      "name": "pitch-out",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/Craig Cossairt/Code/clearlane-review2",
+        "vite",
+        "preview",
+        "--config",
+        "C:/Users/Craig Cossairt/Code/clearlane-review2/vite.config.ts",
+        "--outDir",
+        "C:/Users/Craig Cossairt/Code/clearlane-review2/pitch/out",
+        "--port",
+        "4183",
+        "--strictPort"
+      ],
+      "port": 4183
+    },
+    {
+      "name": "stage3-gate",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/Craig Cossairt/Code/clearlane-stage3",
+        "run",
+        "preview",
+        "--",
+        "--port",
+        "4184",
+        "--strictPort"
+      ],
+      "port": 4184
+    },
+    {
+      "name": "gate4",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/Craig Cossairt/Code/clearlane-copyfix",
+        "run",
+        "preview",
+        "--",
+        "--port",
+        "4186",
+        "--strictPort"
+      ],
+      "port": 4186
+    }
+  ]
+}
